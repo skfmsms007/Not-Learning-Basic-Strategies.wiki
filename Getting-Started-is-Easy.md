@@ -1,3 +1,4 @@
+![](https://www.syracuse.com/resizer/E2rtd4-dcoqN6RXhsGxnl43Yggc=/450x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/DJS7J4RAOZFDLELQNQPRURWKQM.JPG)
 Betting Facts & Betting Fiction
 We remember when the idea of  [안전놀이터](https://nakedemperornews.com) sports betting made people feel uncomfortable. This might surprise you, depending on your age, but it wasn’t actually that long ago. People would associate sports betting with very negative connotations. Anyone who bet on sports was basically considered a degenerate.
 
