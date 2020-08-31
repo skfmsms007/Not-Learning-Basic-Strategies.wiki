@@ -1,5 +1,5 @@
 Betting Facts & Betting Fiction
-We remember when the idea of sports betting made people feel uncomfortable. This might surprise you, depending on your age, but it wasn’t actually that long ago. People would associate sports betting with very negative connotations. Anyone who bet on sports was basically considered a degenerate.
+We remember when the idea of  [안전놀이터](https://nakedemperornews.com) sports betting made people feel uncomfortable. This might surprise you, depending on your age, but it wasn’t actually that long ago. People would associate sports betting with very negative connotations. Anyone who bet on sports was basically considered a degenerate.
 
 Thankfully, the general attitude to sports betting has changed a lot over the years. Sure, there are still some people who think it’s wrong, but they are in the minority now. Sports betting is finally starting to be considered a socially acceptable pastime.
 
